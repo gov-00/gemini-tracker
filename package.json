@@ -1,0 +1,17 @@
+{
+  "name": "gemini-tracker",
+  "version": "1.0.0",
+  "description": "Track Gemini API usage (RPM, RPD, rate limits) in any Python project. Includes a chat demo app.",
+  "main": "example.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "dotenv": "^17.3.1"
+  }
+}
